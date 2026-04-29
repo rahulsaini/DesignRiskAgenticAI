@@ -1,0 +1,1 @@
+package com.irispoc.dra.analysis; public class DesignRiskAgent { public PolicyDecision analyze(){ return PolicyDecision.ALLOW; } }

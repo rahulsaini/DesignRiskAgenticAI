@@ -1,0 +1,1 @@
+package com.irispoc.dra.analysis; public record DesignRiskAgentConfig(int threshold, boolean enableLlm) { public static DesignRiskAgentConfig defaults(){ return new DesignRiskAgentConfig(70,false);} }

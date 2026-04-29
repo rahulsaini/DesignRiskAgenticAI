@@ -1,0 +1,1 @@
+{ "version": "owasp-api-top-10-2023", "mappings": [{"owasp":"API1:2023","cwe":["CWE-639"],"capec":["CAPEC-1"],"stride":["Elevation of Privilege"]}] }

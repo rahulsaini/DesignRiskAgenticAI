@@ -1,0 +1,1 @@
+package com.irispoc.dra.report; import java.nio.file.*; import java.io.IOException; public class JsonReportWriter { public void write(Path out, String content) throws IOException { Files.createDirectories(out.getParent()); Files.writeString(out, content);} }

@@ -1,0 +1,1 @@
+package com.irispoc.dra.analysis; public enum PolicyDecision {ALLOW,BLOCK}

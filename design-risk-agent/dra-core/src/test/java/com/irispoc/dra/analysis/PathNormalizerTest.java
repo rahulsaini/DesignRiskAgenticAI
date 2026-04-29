@@ -1,0 +1,1 @@
+package com.irispoc.dra.analysis; import org.junit.jupiter.api.Test; import static org.assertj.core.api.Assertions.assertThat; class PathNormalizerTest { @Test void normalizesVariables(){ assertThat(PathNormalizer.normalize("/x/{policyId}")).isEqualTo("/x/{id}"); }}

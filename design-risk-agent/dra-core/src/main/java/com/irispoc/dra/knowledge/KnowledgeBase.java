@@ -1,0 +1,1 @@
+package com.irispoc.dra.knowledge; public record KnowledgeBase(String version) {}
