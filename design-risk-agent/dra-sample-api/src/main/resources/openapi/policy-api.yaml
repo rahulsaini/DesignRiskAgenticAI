@@ -1,0 +1,23 @@
+openapi: 3.0.3
+info: { title: Policy API, version: 1.0.0 }
+paths:
+  /api/policies/{policyId}:
+    get:
+      summary: Fetch policy
+      parameters:
+        - in: path
+          name: policyId
+          required: true
+          schema: { type: string }
+      responses: { '200': { description: OK } }
+  /api/enrolments:
+    post:
+      summary: Create enrolment
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+      responses: { '201': { description: Created } }

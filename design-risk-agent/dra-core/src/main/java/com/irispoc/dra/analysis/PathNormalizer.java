@@ -1,0 +1,2 @@
+package com.irispoc.dra.analysis;
+public final class PathNormalizer { private PathNormalizer(){} public static String normalize(String path){ return path==null?"":path.replaceAll("\{[^/]+}\", "{id}"); }}

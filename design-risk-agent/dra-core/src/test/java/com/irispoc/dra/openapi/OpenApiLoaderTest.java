@@ -1,0 +1,1 @@
+package com.irispoc.dra.openapi; import org.junit.jupiter.api.Test; import static org.assertj.core.api.Assertions.assertThat; import java.nio.file.Path; class OpenApiLoaderTest { @Test void loadsSpec(){ assertThat(new OpenApiLoader().load(Path.of("a.yaml")).source()).contains("a.yaml"); }}

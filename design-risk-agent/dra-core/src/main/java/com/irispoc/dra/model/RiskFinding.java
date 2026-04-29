@@ -1,0 +1,1 @@
+package com.irispoc.dra.model; public record RiskFinding(String id, FindingSeverity severity, String message) {}

@@ -1,0 +1,1 @@
+package com.irispoc.dra.agent.agents; import com.irispoc.dra.agent.*; public class BuildRiskReportAgent implements Agent { public void run(AgentContext context){} }

@@ -1,0 +1,1 @@
+package com.irispoc.dra.analysis; import com.irispoc.dra.model.RiskFinding; import java.util.List; public interface Analyzer { List<RiskFinding> analyze(AnalysisContext ctx); }

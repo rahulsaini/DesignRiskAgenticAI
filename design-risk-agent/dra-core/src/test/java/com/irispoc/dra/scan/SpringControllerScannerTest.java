@@ -1,0 +1,1 @@
+package com.irispoc.dra.scan; import org.junit.jupiter.api.Test; import static org.assertj.core.api.Assertions.assertThat; import java.nio.file.Path; class SpringControllerScannerTest { @Test void scans(){ assertThat(new SpringControllerScanner().scan(Path.of("."))).isEmpty(); }}

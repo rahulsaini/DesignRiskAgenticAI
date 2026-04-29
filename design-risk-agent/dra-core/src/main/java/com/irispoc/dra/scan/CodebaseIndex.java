@@ -1,0 +1,1 @@
+package com.irispoc.dra.scan; import com.irispoc.dra.model.CodeEndpoint; import java.util.List; public record CodebaseIndex(List<CodeEndpoint> endpoints) {}

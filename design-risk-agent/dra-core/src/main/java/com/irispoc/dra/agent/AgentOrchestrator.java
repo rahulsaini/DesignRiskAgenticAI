@@ -1,0 +1,1 @@
+package com.irispoc.dra.agent; import java.util.List; public class AgentOrchestrator { private final List<Agent> agents; public AgentOrchestrator(List<Agent> agents){this.agents=agents;} public void run(AgentContext c){agents.forEach(a->a.run(c));}}

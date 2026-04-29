@@ -1,0 +1,1 @@
+package com.irispoc.dra.model; public record CodeEndpoint(String method,String path) {}

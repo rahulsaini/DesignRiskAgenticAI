@@ -1,0 +1,1 @@
+package com.irispoc.dra.analysis.analyzers; import com.irispoc.dra.analysis.*; import com.irispoc.dra.model.RiskFinding; import java.util.*; public class InventoryAnalyzer implements Analyzer { public List<RiskFinding> analyze(AnalysisContext ctx){ return List.of(); } }

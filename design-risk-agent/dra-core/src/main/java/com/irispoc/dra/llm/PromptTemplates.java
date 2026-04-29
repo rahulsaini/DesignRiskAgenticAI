@@ -1,0 +1,1 @@
+package com.irispoc.dra.llm; public final class PromptTemplates { private PromptTemplates(){} public static final String SYSTEM="You are a security reviewer."; }
